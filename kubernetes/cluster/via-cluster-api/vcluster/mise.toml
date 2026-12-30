@@ -1,0 +1,5 @@
+[tools]
+just = "latest"
+kubectl = "latest"
+clusterctl = "latest"
+vcluster = "latest"

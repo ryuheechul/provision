@@ -1,0 +1,4 @@
+[tools]
+just = "latest"
+kubectl = "latest"
+k3d = "latest"
