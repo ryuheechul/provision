@@ -1,0 +1,15 @@
+[tools]
+go = "latest"
+just = "latest"
+kubectl = "latest"
+# kini is built by the go backend from the fork's deep-patch branch (same patch as patch-1 plus a
+# module path rename so go install accepts it). Update the pinned pseudo-version when the branch moves.
+"go:github.com/ryuheechul/cluster-api-provider-incus/cmd/exp/kini" = { version = "v0.0.0-20261231222443-7a61a0db4e81", install_env = { CGO_ENABLED = "0" } }
+
+# Use below instead when the upstream is patched
+# ```
+# kini = { version = "latest", asset_pattern = "kini-*", format = "raw" }
+#
+# [tool_alias]
+# kini = "github:lxc/cluster-api-provider-incus"
+# ```

@@ -1,0 +1,6 @@
+[tools]
+just = "latest"
+kubectl = "latest"
+clusterctl = "latest"
+yq = "latest"
+helm = "latest"
