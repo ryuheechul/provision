@@ -31,8 +31,9 @@ Now we assume that there is a Kubernetes cluster accessible via kubectl. The hos
 The host cluster must have a default `StorageClass`: vcluster pods request a PVC and stay `Pending`
 without one. `make check-host` verifies this and `create-mgmt`/`create-wl` fail early if it is
 missing. On a bare cluster (for example, the CAPN workload cluster from
-[`on-incus`](../on-incus)), install one such as Rancher's `local-path-provisioner` and mark it as
-default yourself. When targeting another cluster, point `KUBECONFIG` at its kubeconfig.
+[`on-incus`](../on-incus)), install one such as
+[local-path-provisioner](../../../storage/local-path-provisioner) and mark it as default yourself.
+When targeting another cluster, point `KUBECONFIG` at its kubeconfig.
 
 Necessary tools should be configured via [mise.toml](./mise.toml) and commands configured via
 [Makefile](./Makefile) (`make install` runs `mise install`; `make doctor` checks your mise setup).
